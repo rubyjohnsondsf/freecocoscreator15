@@ -1,0 +1,11 @@
+{
+  "__version__": "1.0.1",
+  "general": {
+    "start_scene": "8b6da85e-658d-4ef0-963e-f9a1e5c0db90"
+  },
+  "preview": {
+    "current": {
+      "platform": "browser"
+    }
+  }
+}

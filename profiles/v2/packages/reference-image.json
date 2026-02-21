@@ -1,0 +1,17 @@
+{
+  "__version__": "1.0.0",
+  "show": false,
+  "root-path": "C:\\Users\\egoist\\Desktop\\外包",
+  "config": {
+    "images": [],
+    "sceneUUID": {
+      "9327a3c1-ec3c-4fa5-a416-6ffb5e1deece": {
+        "path": ""
+      },
+      "57d39d1d-cece-4db2-b1e8-acc47e2b5bd3": {
+        "path": ""
+      }
+    },
+    "scene": "8b6da85e-658d-4ef0-963e-f9a1e5c0db90"
+  }
+}

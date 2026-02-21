@@ -1,0 +1,68 @@
+{
+  "__version__": "1.0.3",
+  "builder": {
+    "common": {
+      "buildPath": "project://build",
+      "outputName": "vivo-mini-game",
+      "mainBundleCompressionType": "merge_dep",
+      "platform": "vivo-mini-game",
+      "startSceneAssetBundle": true,
+      "useSplashScreen": false,
+      "name": "抓小猪",
+      "scenes": [
+        {
+          "url": "db://assets/scenes/load.scene",
+          "uuid": "8b6da85e-658d-4ef0-963e-f9a1e5c0db90"
+        },
+        {
+          "url": "db://assets/scenes/main.scene",
+          "uuid": "823a6315-0bf3-4891-9d11-002429cf30b0"
+        },
+        {
+          "url": "db://assets/scenes/privacy.scene",
+          "uuid": "13192e05-82ff-4184-986b-712c8fba1c72"
+        },
+        {
+          "url": "db://assets/scenes/enter.scene",
+          "uuid": "57d39d1d-cece-4db2-b1e8-acc47e2b5bd3"
+        },
+        {
+          "url": "db://assets/scenes/login.scene",
+          "uuid": "36966409-e49b-42d5-abe3-3a725426e612"
+        }
+      ],
+      "startScene": "57d39d1d-cece-4db2-b1e8-acc47e2b5bd3"
+    },
+    "options": {
+      "vivo-mini-game": {
+        "package": "com.xuanzhi.zhuaxiaozhu.vivominigame",
+        "icon": "C:\\Users\\egoist\\Desktop\\外包\\抓小猪\\icon.jpg",
+        "versionName": "1.3.0",
+        "versionCode": "130",
+        "minPlatformVersion": 1105,
+        "deviceOrientation": "portrait",
+        "useDebugKey": false,
+        "privatePemPath": "C:\\vivo\\private.pem",
+        "certificatePemPath": "C:\\vivo\\certificate.pem",
+        "separateEngine": false,
+        "__version__": "1.0.3"
+      }
+    },
+    "taskOptionsMap": {
+      "1714479396749": {
+        "package": "com.xuanzhi.zhuaxiaozhu.vivominigame",
+        "icon": "C:\\Users\\egoist\\Desktop\\外包\\抓小猪\\icon.jpg",
+        "versionName": "1.3.0",
+        "versionCode": "130",
+        "minPlatformVersion": 1105,
+        "deviceOrientation": "portrait",
+        "useDebugKey": false,
+        "privatePemPath": "C:\\vivo\\private.pem",
+        "certificatePemPath": "C:\\vivo\\certificate.pem",
+        "separateEngine": false,
+        "__version__": "1.0.3"
+      }
+    },
+    "__version__": "1.3.8"
+  }
+}
